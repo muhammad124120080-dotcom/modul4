@@ -1,0 +1,49 @@
+============================================================
+LAPORAN ANALISIS DATA MIKROSEISMIK
+============================================================
+
+1. INFORMASI UMUM
+----------------------------------------
+Jumlah total kejadian valid: 142
+Periode pengamatan: 2024-02-29 23:29:53 hingga 2024-03-25 21:35:53
+Koordinat pusat monitoring: X=0, Y=0
+
+2. GEMPA DENGAN MAGNITUDO TERBESAR
+----------------------------------------
+Waktu           : 2024-03-03 04:10:14
+Koordinat (X,Y,Z): (-718.2, 804.4, -1170.2) m
+Magnitudo       : 2.97
+Jarak dari pusat: 1078.3 m
+
+3. GEMPA DENGAN MAGNITUDO TERKECIL
+----------------------------------------
+Waktu           : 2024-03-09 01:45:42
+Koordinat (X,Y,Z): (907.9, 1029.7, -1051.9) m
+Magnitudo       : 0.81
+Jarak dari pusat: 1372.8 m
+
+4. ANALISIS KEDALAMAN
+----------------------------------------
+Kedalaman rata-rata         : -948.89 m
+Jumlah gempa dangkal (Z > -1600 m): 134
+Jumlah gempa dalam (Z <= -1600 m) : 8
+
+5. ANALISIS JARAK
+----------------------------------------
+Jarak rata-rata dari pusat : 780.93 m
+Jarak minimum              : 71.42 m
+Jarak maksimum             : 1556.53 m
+Jumlah kejadian dalam radius 500 m: 31
+
+6. STATISTIK LANJUTAN
+----------------------------------------
+Magnitudo rata-rata        : 1.25 ± 0.46
+Magnitudo minimum          : 0.81
+Magnitudo maksimum         : 2.97
+Kedalaman minimum         : -1900.56 m
+Kedalaman maksimum        : -503.82 m
+
+============================================================
+Laporan selesai. Data dianalisis menggunakan Python
+Tanggal pembuatan: 2025-12-17 12:12:48.051199
+============================================================
